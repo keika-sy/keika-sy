@@ -18,12 +18,12 @@
 
 ## Tentang
 
-Saya Keika, developer dari Indonesia. Kebanyakan project saya lahir dari satu
+Aku Keika, developer dari Indonesia. Kebanyakan project aku lahir dari satu
 kebutuhan yang sama: alat yang tetap jalan di HP Android dan server kecil,
-tanpa harus menyewa infrastruktur besar. Kalau bisa tanpa dependensi, saya
-pilih tanpa dependensi. Kalau bisa self-hosted, saya host sendiri.
+tanpa harus menyewa infrastruktur besar. Kalau bisa tanpa dependensi, aku
+pilih tanpa dependensi. Kalau bisa self-hosted, aku host sendiri.
 
-Sehari-hari saya berkutat di Node.js dan Termux, sesekali Rust dan Kotlin
+Sehari-hari aku berkutat di Node.js dan Termux, sesekali Rust dan Kotlin
 untuk hal yang butuh performa atau akses native Android. Project di bawah ini
 semuanya dipakai sendiri dulu, baru dibuka untuk orang lain.
 
@@ -99,7 +99,7 @@ semuanya dipakai sendiri dulu, baru dibuka untuk orang lain.
 
 ## Cara kerja
 
-- Dipakai sendiri dulu. Project yang tidak saya pakai tiap hari biasanya
+- Dipakai sendiri dulu. Project yang tidak aku pakai tiap hari biasanya
   berhenti di tengah jalan, jadi yang sampai rilis adalah yang benar-benar
   kepakai.
 - Tes sebelum rilis, dan vonis akhirnya tetap di HP: tampilan yang lolos tes
@@ -110,7 +110,7 @@ semuanya dipakai sendiri dulu, baru dibuka untuk orang lain.
 ## Kontak
 
 Paling cepat lewat GitHub: buka issue di repo yang bersangkutan, atau lihat
-paket saya di [npm](https://www.npmjs.com/package/agentic-keya).
+paket aku di [npm](https://www.npmjs.com/package/agentic-keya).
 
 <div align="center">
 

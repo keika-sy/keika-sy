@@ -18,41 +18,35 @@
 
 ## Halo
 
-Aku Keika. Hampir semua project di sini lahir karena aku butuh alatnya,
-bukan karena pengen ngisi portofolio. Polanya sama terus: harus jalan di HP
-Android atau VPS kecil, kalau bisa tanpa dependensi, dan kalau bisa kuhost
-sendiri.
+Hi, perkenalkan Aku Keika, aku adalah developer kecil yang ingin mengenal
+dunia teknologi. Hampir semua project di sini lahir karena aku butuh alatnya
+yang bisa ku kembangkan sendiri, jangan lupa mampir ya xixixixi.
 
-Sehari-hari aku ngoprek Node.js di Termux. Rust sama Kotlin kupakai kalau
-memang butuh, bukan buat gaya. Bot WhatsApp-ku jalan terus di VPS, coding
-agent-ku kupakai sendiri tiap hari, dan dashboard GitHub kubangun pakai Rust
-karena penasaran aja rasanya gimana.
-
-## Yang lagi kuoprek
+## My project
 
 - **[Agentic Keya](https://github.com/keika-sy/agentic-keya)**: coding agent
   di terminal, kupakai dari HP. Zero dependency, Node 13 aja cukup, dan dia
   nggak jalanin apa-apa tanpa izinmu. Ada di
   [npm](https://www.npmjs.com/package/agentic-keya) kalau mau coba.
   `Node.js` `CLI` `AI agent`
-- **[GitHub Dashboard Rust](https://github.com/keika-sy/github-dashboard-rust)**
-  — profil, repo, statistik, dan aktivitas GitHub dalam satu halaman.
+- **[GitHub Dashboard Rust](https://github.com/keika-sy/github-dashboard-rust)**:
+  profil, repo, statistik, dan aktivitas GitHub dalam satu halaman.
   Backend-nya Axum, UI-nya nempel di binary yang sama.
   `Rust` `Axum` `JavaScript`
 - **[KeiNode](https://github.com/keika-sy/keinode)**: HP Android jadi
   mini-server. Panelnya jalan di Termux, tanpa root, tanpa dependensi.
   `Node.js` `Termux` `Android`
-- **[Muse WhatsApp Tools](https://github.com/keika-sy/muse-whatsapp-tools)**
-  — gateway WhatsApp pakai Baileys, ada MCP tools, CLI, dan API localhost.
+- **[Muse WhatsApp Tools](https://github.com/keika-sy/muse-whatsapp-tools)**:
+  gateway WhatsApp pakai Baileys, ada MCP tools, CLI, dan API localhost.
   Nama bot sama owner tinggal ganti di config.
   `Node.js` `Baileys` `MCP`
-- **[Android Ports Master](https://github.com/keika-sy/android-ports-master)**
-  Katalog port game native Android, 1.926 entri, kukurasi bareng komunitas
+- **[Android Ports Master](https://github.com/keika-sy/android-ports-master)**:
+  katalog port game native Android, 1.926 entri, kukurasi bareng komunitas
   r/AndroidNativePorts.
   `HTML` `katalog`
-- **[Install OpenCode di Termux](https://github.com/keika-sy/install-opencode-termux)**
-  — panduan dan installer OpenCode native di Termux, termasuk error-error
-  yang nggak ditulis di docs resmi.
+- **[Install OpenCode di Termux](https://github.com/keika-sy/install-opencode-termux)**:
+  panduan dan installer OpenCode native di Termux, termasuk error-error yang
+  nggak ditulis di docs resmi.
   `Shell` `Termux`
 
 ## Tech Stack
@@ -97,15 +91,6 @@ karena penasaran aja rasanya gimana.
 </picture>
 
 </div>
-
-## Cara aku kerja
-
-- Kupakai sendiri dulu. Yang nggak kupakai tiap hari biasanya mati di tengah
-  jalan, jadi yang sampai rilis ya yang beneran kepakai.
-- Tes hijau belum cukup. Kalau di HP tampilannya berantakan, ya belum
-  selesai. Vonis akhir selalu layar HP.
-- Batas kutulis apa adanya, termasuk fitur yang belum terbukti. Nggak ada
-  badge yang angkanya dikarang.
 
 ## Kontak
 

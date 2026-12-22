@@ -16,42 +16,43 @@
 
 </div>
 
-## Tentang
+## Halo
 
-Aku Keika, developer dari Indonesia. Kebanyakan project aku lahir dari satu
-kebutuhan yang sama: alat yang tetap jalan di HP Android dan server kecil,
-tanpa harus menyewa infrastruktur besar. Kalau bisa tanpa dependensi, aku
-pilih tanpa dependensi. Kalau bisa self-hosted, aku host sendiri.
+Aku Keika. Hampir semua project di sini lahir karena aku butuh alatnya,
+bukan karena pengen ngisi portofolio. Polanya sama terus: harus jalan di HP
+Android atau VPS kecil, kalau bisa tanpa dependensi, dan kalau bisa kuhost
+sendiri.
 
-Sehari-hari aku berkutat di Node.js dan Termux, sesekali Rust dan Kotlin
-untuk hal yang butuh performa atau akses native Android. Project di bawah ini
-semuanya dipakai sendiri dulu, baru dibuka untuk orang lain.
+Sehari-hari aku ngoprek Node.js di Termux. Rust sama Kotlin kupakai kalau
+memang butuh, bukan buat gaya. Bot WhatsApp-ku jalan terus di VPS, coding
+agent-ku kupakai sendiri tiap hari, dan dashboard GitHub kubangun pakai Rust
+karena penasaran aja rasanya gimana.
 
-## Yang lagi dibangun
+## Yang lagi kuoprek
 
-- **[Agentic Keya](https://github.com/keika-sy/agentic-keya)** — coding agent
-  terminal yang betah di HP. Zero dependencies, jalan di Node.js 13 ke atas,
-  izin eksekusi tetap di tangan pengguna. Terbit di
-  [npm](https://www.npmjs.com/package/agentic-keya).
+- **[Agentic Keya](https://github.com/keika-sy/agentic-keya)**: coding agent
+  di terminal, kupakai dari HP. Zero dependency, Node 13 aja cukup, dan dia
+  nggak jalanin apa-apa tanpa izinmu. Ada di
+  [npm](https://www.npmjs.com/package/agentic-keya) kalau mau coba.
   `Node.js` `CLI` `AI agent`
 - **[GitHub Dashboard Rust](https://github.com/keika-sy/github-dashboard-rust)**
-  — dashboard GitHub (profil, repo, statistik, aktivitas) dengan backend
-  Axum dan UI dark glass yang di-embed langsung ke binary.
+  — profil, repo, statistik, dan aktivitas GitHub dalam satu halaman.
+  Backend-nya Axum, UI-nya nempel di binary yang sama.
   `Rust` `Axum` `JavaScript`
-- **[KeiNode](https://github.com/keika-sy/keinode)** — mini-server pribadi di
-  HP Android: panel self-hosted di Termux, tanpa root, tanpa dependensi.
+- **[KeiNode](https://github.com/keika-sy/keinode)**: HP Android jadi
+  mini-server. Panelnya jalan di Termux, tanpa root, tanpa dependensi.
   `Node.js` `Termux` `Android`
 - **[Muse WhatsApp Tools](https://github.com/keika-sy/muse-whatsapp-tools)**
-  — gateway WhatsApp berbasis Baileys dengan MCP tools, CLI, dan API
-  localhost. Nama bot dan owner murni dari config.
+  — gateway WhatsApp pakai Baileys, ada MCP tools, CLI, dan API localhost.
+  Nama bot sama owner tinggal ganti di config.
   `Node.js` `Baileys` `MCP`
 - **[Android Ports Master](https://github.com/keika-sy/android-ports-master)**
-  — katalog dan dashboard port game native Android, 1.297 entri hasil kurasi
-  komunitas r/AndroidNativePorts.
+  — katalog port game native Android, 1.297 entri, kukurasi bareng komunitas
+  r/AndroidNativePorts.
   `HTML` `katalog`
 - **[Install OpenCode di Termux](https://github.com/keika-sy/install-opencode-termux)**
-  — panduan dan installer OpenCode native di Termux, termasuk jebakan yang
-  biasanya tidak ditulis di dokumentasi resmi.
+  — panduan dan installer OpenCode native di Termux, termasuk error-error
+  yang nggak ditulis di docs resmi.
   `Shell` `Termux`
 
 ## Tech Stack
@@ -76,7 +77,7 @@ semuanya dipakai sendiri dulu, baru dibuka untuk orang lain.
 
 </div>
 
-## GitHub Analytics
+## Statistik
 
 <div align="center">
 
@@ -97,20 +98,19 @@ semuanya dipakai sendiri dulu, baru dibuka untuk orang lain.
 
 </div>
 
-## Cara kerja
+## Cara aku kerja
 
-- Dipakai sendiri dulu. Project yang tidak aku pakai tiap hari biasanya
-  berhenti di tengah jalan, jadi yang sampai rilis adalah yang benar-benar
-  kepakai.
-- Tes sebelum rilis, dan vonis akhirnya tetap di HP: tampilan yang lolos tes
-  tapi berantakan di layar kecil tetap dianggap belum selesai.
-- Batas ditulis apa adanya di README tiap project, termasuk fitur yang belum
-  terbukti. Tidak ada badge yang angkanya dikarang.
+- Kupakai sendiri dulu. Yang nggak kupakai tiap hari biasanya mati di tengah
+  jalan, jadi yang sampai rilis ya yang beneran kepakai.
+- Tes hijau belum cukup. Kalau di HP tampilannya berantakan, ya belum
+  selesai. Vonis akhir selalu layar HP.
+- Batas kutulis apa adanya, termasuk fitur yang belum terbukti. Nggak ada
+  badge yang angkanya dikarang.
 
 ## Kontak
 
-Paling cepat lewat GitHub: buka issue di repo yang bersangkutan, atau lihat
-paket aku di [npm](https://www.npmjs.com/package/agentic-keya).
+Mau nanya atau nemu bug, buka issue aja di repo-nya. Paketku juga ada di
+[npm](https://www.npmjs.com/package/agentic-keya).
 
 <div align="center">
 

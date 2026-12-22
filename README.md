@@ -87,6 +87,14 @@ semuanya dipakai sendiri dulu, baru dibuka untuk orang lain.
 
 <img src="https://streak-stats.demolab.com/?user=keika-sy&hide_border=true&background=262A38&stroke=34394A&ring=6EE7B7&fire=6EE7B7&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=6EE7B7&sideLabels=9AA4B2&dates=9AA4B2" height="160" alt="Contribution streak">
 
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/keika-sy/keika-sy/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/keika-sy/keika-sy/output/github-contribution-grid-snake.svg">
+  <img src="https://raw.githubusercontent.com/keika-sy/keika-sy/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake">
+</picture>
+
 </div>
 
 ## Cara kerja

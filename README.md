@@ -47,7 +47,7 @@ karena penasaran aja rasanya gimana.
   Nama bot sama owner tinggal ganti di config.
   `Node.js` `Baileys` `MCP`
 - **[Android Ports Master](https://github.com/keika-sy/android-ports-master)**
-  — katalog port game native Android, 1.926 entri, kukurasi bareng komunitas
+  Katalog port game native Android, 1.926 entri, kukurasi bareng komunitas
   r/AndroidNativePorts.
   `HTML` `katalog`
 - **[Install OpenCode di Termux](https://github.com/keika-sy/install-opencode-termux)**
